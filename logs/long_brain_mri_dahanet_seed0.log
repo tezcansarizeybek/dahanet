@@ -1,0 +1,103 @@
+brain_mri/dahanet/seed0 epoch   0 | loss 1.771 | val 70.26 (best 70.26) | 49s | routing 0.78, 0.74, 0.73, 0.66
+brain_mri/dahanet/seed0 epoch   1 | loss 1.631 | val 74.91 (best 74.91) | 11s | routing 0.67, 0.52, 0.47, 0.46
+brain_mri/dahanet/seed0 epoch   2 | loss 1.559 | val 74.72 (best 74.91) | 10s | routing 0.60, 0.48, 0.54, 0.53
+brain_mri/dahanet/seed0 epoch   3 | loss 1.512 | val 80.67 (best 80.67) | 10s | routing 0.58, 0.54, 0.58, 0.56
+brain_mri/dahanet/seed0 epoch   4 | loss 1.396 | val 80.30 (best 80.67) | 10s | routing 0.57, 0.62, 0.59, 0.53
+brain_mri/dahanet/seed0 epoch   5 | loss 1.342 | val 82.34 (best 82.34) | 10s | routing 0.61, 0.67, 0.58, 0.52
+brain_mri/dahanet/seed0 epoch   6 | loss 1.276 | val 86.99 (best 86.99) | 10s | routing 0.68, 0.67, 0.52, 0.50
+brain_mri/dahanet/seed0 epoch   7 | loss 1.193 | val 89.03 (best 89.03) | 10s | routing 0.69, 0.63, 0.49, 0.46
+brain_mri/dahanet/seed0 epoch   8 | loss 1.172 | val 89.22 (best 89.22) | 10s | routing 0.63, 0.61, 0.48, 0.47
+brain_mri/dahanet/seed0 epoch   9 | loss 1.175 | val 88.85 (best 89.22) | 10s | routing 0.70, 0.60, 0.48, 0.48
+brain_mri/dahanet/seed0 epoch  10 | loss 1.142 | val 88.66 (best 89.22) | 10s | routing 0.71, 0.57, 0.49, 0.46
+brain_mri/dahanet/seed0 epoch  11 | loss 1.084 | val 88.66 (best 89.22) | 10s | routing 0.69, 0.55, 0.44, 0.42
+brain_mri/dahanet/seed0 epoch  12 | loss 1.125 | val 90.33 (best 90.33) | 10s | routing 0.67, 0.57, 0.51, 0.47
+brain_mri/dahanet/seed0 epoch  13 | loss 1.013 | val 90.33 (best 90.33) | 10s | routing 0.65, 0.53, 0.43, 0.42
+brain_mri/dahanet/seed0 epoch  14 | loss 1.024 | val 89.96 (best 90.33) | 10s | routing 0.67, 0.52, 0.43, 0.41
+brain_mri/dahanet/seed0 epoch  15 | loss 1.007 | val 90.52 (best 90.52) | 10s | routing 0.70, 0.53, 0.43, 0.43
+brain_mri/dahanet/seed0 epoch  16 | loss 1.105 | val 91.08 (best 91.08) | 10s | routing 0.69, 0.56, 0.51, 0.49
+brain_mri/dahanet/seed0 epoch  17 | loss 1.032 | val 90.33 (best 91.08) | 10s | routing 0.69, 0.53, 0.45, 0.43
+brain_mri/dahanet/seed0 epoch  18 | loss 1.057 | val 90.33 (best 91.08) | 10s | routing 0.66, 0.55, 0.45, 0.42
+brain_mri/dahanet/seed0 epoch  19 | loss 0.942 | val 90.52 (best 91.08) | 10s | routing 0.65, 0.53, 0.40, 0.37
+brain_mri/dahanet/seed0 epoch  20 | loss 1.009 | val 89.59 (best 91.08) | 10s | routing 0.63, 0.52, 0.43, 0.41
+brain_mri/dahanet/seed0 epoch  21 | loss 0.991 | val 90.33 (best 91.08) | 10s | routing 0.67, 0.54, 0.43, 0.42
+brain_mri/dahanet/seed0 epoch  22 | loss 1.031 | val 90.33 (best 91.08) | 10s | routing 0.65, 0.56, 0.46, 0.45
+brain_mri/dahanet/seed0 epoch  23 | loss 1.009 | val 90.89 (best 91.08) | 10s | routing 0.68, 0.53, 0.42, 0.40
+brain_mri/dahanet/seed0 epoch  24 | loss 0.986 | val 91.26 (best 91.26) | 10s | routing 0.62, 0.51, 0.43, 0.41
+brain_mri/dahanet/seed0 epoch  25 | loss 1.072 | val 91.26 (best 91.26) | 10s | routing 0.67, 0.53, 0.48, 0.47
+brain_mri/dahanet/seed0 epoch  26 | loss 0.956 | val 91.45 (best 91.45) | 10s | routing 0.68, 0.50, 0.42, 0.39
+brain_mri/dahanet/seed0 epoch  27 | loss 1.028 | val 91.26 (best 91.45) | 10s | routing 0.67, 0.57, 0.44, 0.42
+brain_mri/dahanet/seed0 epoch  28 | loss 0.955 | val 91.26 (best 91.45) | 10s | routing 0.63, 0.49, 0.39, 0.39
+brain_mri/dahanet/seed0 epoch  29 | loss 0.911 | val 90.71 (best 91.45) | 10s | routing 0.61, 0.50, 0.38, 0.37
+brain_mri/dahanet/seed0 epoch  30 | loss 0.952 | val 90.71 (best 91.45) | 10s | routing 0.65, 0.48, 0.40, 0.38
+brain_mri/dahanet/seed0 epoch  31 | loss 0.911 | val 91.45 (best 91.45) | 10s | routing 0.60, 0.50, 0.39, 0.37
+brain_mri/dahanet/seed0 epoch  32 | loss 0.954 | val 91.64 (best 91.64) | 10s | routing 0.63, 0.53, 0.42, 0.42
+brain_mri/dahanet/seed0 epoch  33 | loss 0.986 | val 92.75 (best 92.75) | 10s | routing 0.65, 0.53, 0.45, 0.42
+brain_mri/dahanet/seed0 epoch  34 | loss 0.986 | val 92.94 (best 92.94) | 10s | routing 0.68, 0.54, 0.44, 0.40
+brain_mri/dahanet/seed0 epoch  35 | loss 0.940 | val 93.49 (best 93.49) | 10s | routing 0.63, 0.49, 0.41, 0.39
+brain_mri/dahanet/seed0 epoch  36 | loss 0.967 | val 92.75 (best 93.49) | 10s | routing 0.60, 0.50, 0.43, 0.41
+brain_mri/dahanet/seed0 epoch  37 | loss 0.964 | val 92.01 (best 93.49) | 10s | routing 0.64, 0.52, 0.43, 0.39
+brain_mri/dahanet/seed0 epoch  38 | loss 0.981 | val 92.19 (best 93.49) | 10s | routing 0.64, 0.52, 0.42, 0.40
+brain_mri/dahanet/seed0 epoch  39 | loss 1.010 | val 92.38 (best 93.49) | 10s | routing 0.65, 0.52, 0.44, 0.42
+brain_mri/dahanet/seed0 epoch  40 | loss 0.899 | val 92.19 (best 93.49) | 10s | routing 0.60, 0.50, 0.38, 0.35
+brain_mri/dahanet/seed0 epoch  41 | loss 0.979 | val 91.64 (best 93.49) | 10s | routing 0.65, 0.51, 0.43, 0.41
+brain_mri/dahanet/seed0 epoch  42 | loss 0.936 | val 91.64 (best 93.49) | 10s | routing 0.62, 0.49, 0.38, 0.37
+brain_mri/dahanet/seed0 epoch  43 | loss 0.911 | val 91.08 (best 93.49) | 10s | routing 0.61, 0.49, 0.39, 0.37
+brain_mri/dahanet/seed0 epoch  44 | loss 0.949 | val 91.26 (best 93.49) | 10s | routing 0.62, 0.49, 0.41, 0.40
+brain_mri/dahanet/seed0 epoch  45 | loss 0.921 | val 91.45 (best 93.49) | 10s | routing 0.61, 0.48, 0.41, 0.38
+brain_mri/dahanet/seed0 epoch  46 | loss 0.976 | val 91.82 (best 93.49) | 10s | routing 0.64, 0.52, 0.43, 0.40
+brain_mri/dahanet/seed0 epoch  47 | loss 0.934 | val 91.82 (best 93.49) | 10s | routing 0.61, 0.51, 0.39, 0.37
+brain_mri/dahanet/seed0 epoch  48 | loss 0.967 | val 92.19 (best 93.49) | 10s | routing 0.64, 0.48, 0.43, 0.40
+brain_mri/dahanet/seed0 epoch  49 | loss 0.876 | val 91.64 (best 93.49) | 10s | routing 0.63, 0.49, 0.38, 0.34
+brain_mri/dahanet/seed0 epoch  50 | loss 0.908 | val 91.45 (best 93.49) | 10s | routing 0.62, 0.45, 0.38, 0.36
+brain_mri/dahanet/seed0 epoch  51 | loss 1.029 | val 91.64 (best 93.49) | 10s | routing 0.62, 0.54, 0.45, 0.43
+brain_mri/dahanet/seed0 epoch  52 | loss 0.897 | val 92.75 (best 93.49) | 10s | routing 0.63, 0.50, 0.38, 0.35
+brain_mri/dahanet/seed0 epoch  53 | loss 0.980 | val 92.75 (best 93.49) | 10s | routing 0.62, 0.52, 0.43, 0.42
+brain_mri/dahanet/seed0 epoch  54 | loss 0.939 | val 92.57 (best 93.49) | 10s | routing 0.60, 0.49, 0.41, 0.37
+brain_mri/dahanet/seed0 epoch  55 | loss 0.819 | val 92.38 (best 93.49) | 10s | routing 0.62, 0.47, 0.35, 0.31
+brain_mri/dahanet/seed0 epoch  56 | loss 0.918 | val 92.38 (best 93.49) | 10s | routing 0.61, 0.46, 0.40, 0.37
+brain_mri/dahanet/seed0 epoch  57 | loss 0.949 | val 92.75 (best 93.49) | 10s | routing 0.61, 0.53, 0.42, 0.40
+brain_mri/dahanet/seed0 epoch  58 | loss 0.883 | val 92.94 (best 93.49) | 10s | routing 0.59, 0.48, 0.39, 0.36
+brain_mri/dahanet/seed0 epoch  59 | loss 0.823 | val 92.75 (best 93.49) | 10s | routing 0.63, 0.47, 0.34, 0.31
+brain_mri/dahanet/seed0 epoch  60 | loss 0.900 | val 92.57 (best 93.49) | 10s | routing 0.59, 0.48, 0.40, 0.38
+brain_mri/dahanet/seed0 epoch  61 | loss 0.900 | val 92.75 (best 93.49) | 10s | routing 0.60, 0.51, 0.40, 0.37
+brain_mri/dahanet/seed0 epoch  62 | loss 0.956 | val 92.94 (best 93.49) | 10s | routing 0.63, 0.52, 0.43, 0.41
+brain_mri/dahanet/seed0 epoch  63 | loss 0.966 | val 93.12 (best 93.49) | 10s | routing 0.64, 0.52, 0.43, 0.41
+brain_mri/dahanet/seed0 epoch  64 | loss 0.944 | val 92.94 (best 93.49) | 10s | routing 0.61, 0.49, 0.41, 0.40
+brain_mri/dahanet/seed0 epoch  65 | loss 0.857 | val 92.94 (best 93.49) | 10s | routing 0.58, 0.45, 0.35, 0.33
+brain_mri/dahanet/seed0 epoch  66 | loss 0.990 | val 92.94 (best 93.49) | 10s | routing 0.63, 0.53, 0.45, 0.41
+brain_mri/dahanet/seed0 epoch  67 | loss 0.899 | val 93.31 (best 93.49) | 10s | routing 0.59, 0.46, 0.36, 0.34
+brain_mri/dahanet/seed0 epoch  68 | loss 0.901 | val 93.12 (best 93.49) | 10s | routing 0.62, 0.50, 0.38, 0.35
+brain_mri/dahanet/seed0 epoch  69 | loss 0.957 | val 92.75 (best 93.49) | 10s | routing 0.61, 0.51, 0.43, 0.41
+brain_mri/dahanet/seed0 epoch  70 | loss 0.921 | val 93.49 (best 93.49) | 10s | routing 0.62, 0.51, 0.40, 0.36
+brain_mri/dahanet/seed0 epoch  71 | loss 0.917 | val 93.12 (best 93.49) | 10s | routing 0.60, 0.49, 0.41, 0.38
+brain_mri/dahanet/seed0 epoch  72 | loss 0.905 | val 93.12 (best 93.49) | 10s | routing 0.62, 0.47, 0.38, 0.35
+brain_mri/dahanet/seed0 epoch  73 | loss 0.887 | val 93.31 (best 93.49) | 10s | routing 0.61, 0.46, 0.40, 0.36
+brain_mri/dahanet/seed0 epoch  74 | loss 0.833 | val 93.12 (best 93.49) | 10s | routing 0.58, 0.47, 0.36, 0.32
+brain_mri/dahanet/seed0 epoch  75 | loss 0.929 | val 93.12 (best 93.49) | 10s | routing 0.63, 0.49, 0.42, 0.38
+early stopping at epoch 75
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=160404, pipe_handle=2068)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sariz\miniconda3\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\sariz\miniconda3\Lib\multiprocessing\spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sariz\miniconda3\Lib\multiprocessing\spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sariz\miniconda3\Lib\multiprocessing\spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\dev\dahanettez\DAHANet\train.py", line 10, in <module>
+    import torch
+  File "C:\Users\sariz\miniconda3\Lib\site-packages\torch\__init__.py", line 288, in <module>
+    _load_dll_libraries()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\sariz\miniconda3\Lib\site-packages\torch\__init__.py", line 271, in _load_dll_libraries
+    raise err
+OSError: [WinError 1455] Bu işlemin tamamlanması için disk belleği dosyası çok küçük. Error loading "C:\Users\sariz\miniconda3\Lib\site-packages\torch\lib\nvperf_host.dll" or one of its dependencies.

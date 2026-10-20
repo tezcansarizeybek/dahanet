@@ -1,0 +1,7 @@
+{
+  "accuracy_routed": 0.9015280135823429,
+  "accuracy_not_routed": 0.9833795013850416,
+  "fraction_routed": 0.4492753623188406,
+  "errors_routed": 58,
+  "errors_total": 70
+}

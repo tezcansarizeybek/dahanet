@@ -1,0 +1,26 @@
+{
+  "weight_decay": 0.05,
+  "warmup_epochs": 12,
+  "label_smoothing": 0.02,
+  "mix_prob": 0.5,
+  "aux_weight": 0.05,
+  "cog_weight": 0.05,
+  "ema_decay": 0.99965,
+  "grad_clip": 1.0,
+  "checkpoint_every": 1,
+  "epochs": 100,
+  "batch_size": 256,
+  "lr": 0.001,
+  "dataset": "tiny_imagenet",
+  "model": "mobilenetv3_small_100",
+  "seed": 1,
+  "num_classes": 200,
+  "img_size": 64,
+  "environment": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "cpu": "x86_64",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "python": "3.13.15"
+  }
+}

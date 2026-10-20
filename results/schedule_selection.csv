@@ -1,0 +1,16 @@
+dataset,run,model,epochs,lr,patience,val_accuracy,best_epoch,epochs_trained,params_m
+brain_mri,dahanet_long,dahanet,200,0.001,40,93.49,35,76,5.84
+brain_mri,dahanet_long_lr2x,dahanet,200,0.002,40,89.03,19,60,5.84
+brain_mri,dahanet_lr2x,dahanet,100,0.002,25,91.64,97,100,5.84
+brain_mri,dahanet_s_base,dahanet_s,100,0.001,25,96.47,72,98,2.98
+brain_mri,dahanet_s_long,dahanet_s,200,0.001,40,98.51,142,183,2.98
+chest_ct,dahanet_long,dahanet,300,0.0005,,86.15,262,300,5.84
+chest_ct,dahanet_long_lr2x,dahanet,300,0.001,,64.62,289,300,5.84
+chest_ct,dahanet_lr2x,dahanet,150,0.001,,60.0,147,150,5.84
+chest_ct,dahanet_s_base,dahanet_s,150,0.0005,,76.92,80,150,2.98
+chest_ct,dahanet_s_long,dahanet_s,300,0.0005,,81.54,208,300,2.98
+flowers102,dahanet_long,dahanet,400,0.001,,94.53,391,400,6.05
+flowers102,dahanet_long_lr2x,dahanet,400,0.002,,93.4,379,400,6.05
+flowers102,dahanet_lr2x,dahanet,200,0.002,,88.57,191,200,6.05
+flowers102,dahanet_s_base,dahanet_s,200,0.001,,91.99,182,200,3.14
+flowers102,dahanet_s_long,dahanet_s,400,0.001,,95.07,380,400,3.14

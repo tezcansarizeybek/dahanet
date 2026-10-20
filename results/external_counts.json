@@ -1,0 +1,28 @@
+{
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "pmram": {
+    "images": 1505,
+    "kept": 540,
+    "per_class": [
+      162,
+      301,
+      77,
+      0
+    ]
+  },
+  "bdneuro": {
+    "images": 5941,
+    "kept": 1547,
+    "per_class": [
+      861,
+      235,
+      189,
+      262
+    ]
+  }
+}

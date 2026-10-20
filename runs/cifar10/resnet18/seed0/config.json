@@ -1,0 +1,27 @@
+{
+  "weight_decay": 0.05,
+  "warmup_epochs": 12,
+  "label_smoothing": 0.02,
+  "mix_prob": 0.5,
+  "aux_weight": 0.05,
+  "cog_weight": 0.05,
+  "ema_decay": 0.99965,
+  "grad_clip": 1.0,
+  "checkpoint_every": 5,
+  "epochs": 200,
+  "batch_size": 256,
+  "lr": 0.001,
+  "dataset": "cifar10",
+  "model": "resnet18",
+  "seed": 0,
+  "num_classes": 10,
+  "img_size": 32,
+  "environment": {
+    "host": "9139e68a7164",
+    "gpu": "Tesla T4",
+    "cpu": "x86_64",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "python": "3.13.15"
+  }
+}

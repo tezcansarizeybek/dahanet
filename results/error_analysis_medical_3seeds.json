@@ -1,0 +1,72 @@
+{
+  "brain_mri": {
+    "per_seed": {
+      "seed0": {
+        "n": 1311,
+        "errors": 70,
+        "routed": 589,
+        "errors_routed": 58,
+        "accuracy_routed": 0.9015280135823429,
+        "accuracy_not_routed": 0.9833795013850416
+      },
+      "seed1": {
+        "n": 1311,
+        "errors": 74,
+        "routed": 599,
+        "errors_routed": 61,
+        "accuracy_routed": 0.8981636060100167,
+        "accuracy_not_routed": 0.9817415730337079
+      },
+      "seed2": {
+        "n": 1311,
+        "errors": 77,
+        "routed": 583,
+        "errors_routed": 64,
+        "accuracy_routed": 0.8902229845626072,
+        "accuracy_not_routed": 0.9821428571428571
+      }
+    },
+    "pooled": {
+      "n": 3933,
+      "errors": 221,
+      "errors_routed": 183,
+      "accuracy_routed": 0.8966685488424618,
+      "accuracy_not_routed": 0.9824236817761333
+    }
+  },
+  "chest_ct": {
+    "per_seed": {
+      "seed0": {
+        "n": 315,
+        "errors": 47,
+        "routed": 278,
+        "errors_routed": 47,
+        "accuracy_routed": 0.8309352517985611,
+        "accuracy_not_routed": 1.0
+      },
+      "seed1": {
+        "n": 315,
+        "errors": 61,
+        "routed": 278,
+        "errors_routed": 61,
+        "accuracy_routed": 0.7805755395683454,
+        "accuracy_not_routed": 1.0
+      },
+      "seed2": {
+        "n": 315,
+        "errors": 72,
+        "routed": 269,
+        "errors_routed": 72,
+        "accuracy_routed": 0.7323420074349443,
+        "accuracy_not_routed": 1.0
+      }
+    },
+    "pooled": {
+      "n": 945,
+      "errors": 180,
+      "errors_routed": 180,
+      "accuracy_routed": 0.7818181818181819,
+      "accuracy_not_routed": 1.0
+    }
+  }
+}
